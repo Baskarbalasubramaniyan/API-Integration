@@ -40,8 +40,8 @@ function Addtocart() {
         {/* <Route path="/" element={<ApiIntegration/>}></Route> */}
         {/* <Route path="/" element={<ParentCom />}></Route> */}
         {/* <Route path="/" element={<Parent />}></Route> */}
-        {/* <Route path="/" element={<UserComponent />}></Route> */}
-        <Route path="/form" element={<Apiform />}></Route>
+        <Route path="/" element={<UserComponent />}></Route>
+        {/* <Route path="/form" element={<Apiform />}></Route> */}
 
       </Routes>
     </BrowserRouter>
